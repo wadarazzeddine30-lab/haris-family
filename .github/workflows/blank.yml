@@ -39,7 +39,7 @@ jobs:
       - name: Install dependencies
         if: steps.locate.outputs.found == 'true'
         working-directory: ${{ steps.locate.outputs.dir }}
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build project
         if: steps.locate.outputs.found == 'true'
